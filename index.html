@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خرید اشتراک</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:tahoma;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:500px;
+    background:#1e293b;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,.4);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+select,button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+}
+
+select{
+    background:#334155;
+    color:white;
+}
+
+.price-box{
+    background:#0f172a;
+    margin-top:20px;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.price{
+    font-size:3
+0px;
+    color:#38bdf8;
+    margin-top:10px;
+}
+
+.pay-box{
+    display:none;
+    margin-top:20px;
+    background:#334155;
+    padding:20px;
+    border-radius:15px;
+}
+
+.card{
+    text-align:center;
+    font-size:22px;
+    margin-top:10px;
+}
+
+.note{
+    margin-top:15px;
+    line-height:30px;
+    color:#ddd;
+}
+
+.btn{
+    margin-top:20px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+}
+
+.baleh{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    background:#22c55e;
+    color:white;
+    padding:14px;
+    border-radius:12px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>خرید اشتراک</h1>
+
+
+
+<p style="color:red; text-align:center; font-weight:bold; margin-top:15px;">
+⚠️ هشدار: قیمت‌ها به صورت تومان هستند.
+پول پس داده نمی شود.
+</p>
+
+
+
+
+<label>انتخاب پلن</label>
+
+<select id="plan" onchange="calculate()">
+
+<option value="150000">
+10 گیگ - 1 ماه
+</option>
+
+<option value="300000">
+20 گیگ - 1 ماه
+</option>
+
+<option value="400000">
+30 گیگ - 1 ماه
+</opt
+i
+
+on>
+
+<option value=
+
+"300000">
+ نامحدود - 1 ماه
+</option>
+
+</select>
+
+<div class="price-box">
+
+مبلغ قابل پرداخت
+
+<div clas
+s
+="price">
+<span id="price"></span>
+تومان
+</div>
+
+</div>
+
+<button class="btn" onclick="showPay()">
+ادامه و پرداخت
+</button>
+
+<div class="pay-box" id="payBox">
+
+<h3 style="text-align:center">
+اطلاعات پرداخت
+</h3>
+
+<div class="card">
+6219-8619-0252-2449
+</div>
+
+<p style="text-align:center;margin-top:10px">
+نام صاحب حساب: محمدصالح قنبرپور
+</p>
+
+<div class="note">
+
+پس از واریز، از رسید پرداخت اسکرین‌شات بگیرید و در بله ارسال کنید.
+
+پس از تأیید پرداخت، کانفیگ برای شما ارسال خواهد شد.
+
+</div>
+
+<a
+class="baleh"
+href="https://ble.ir/mgh_ghgh"
+target="_blank">
+
+ارسال فیش در بله
+
+</a>
+
+</div>
+
+</div>
+
+<script>
+
+function calculate(){
+
+let price =
+document.getElementById("plan").value;
+
+document.getElementById("price")
+.innerText =
+Number(price).toLocaleString();
+
+}
+
+function showPay(){
+
+document.getElementById("payBox")
+.style.display = "block";
+
+}
+calculate();
+
+</script>
+
+</body>
+</html>
